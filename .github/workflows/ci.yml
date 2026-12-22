@@ -36,4 +36,4 @@ jobs:
               assert parts[2].strip(), f"{skill}: empty instructions"
           print(f"Validated {len(skills)} skills")
           PY
-          find . -name '*.sh' -not -path './.git/*' -exec bash -n {} \;
+          find . -name '*.sh' -not -path './.git/*' -exec bash -c 'for script do bash -n "$script" || exit; done' bash {} +
