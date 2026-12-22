@@ -1,10 +1,8 @@
-# Agent Skills For Real Engineers
+# Product and engineering agent skills
 
-My agent skills that I use every day to do real engineering - not vibe coding.
+This collection is based on [Matt Pocock's Skills for Real Engineers](https://github.com/mattpocock/skills). The upstream author retains credit under the [MIT license](LICENSE). The commands below install the upstream versions.
 
-If you want to keep up with changes to these skills, and any new ones I create, you can join ~60,000 other devs on my newsletter:
-
-[Sign Up To The Newsletter](https://www.aihero.dev/s/skills-newsletter)
+For a product workflow, start with `grill-me` to resolve open design questions, then use `to-prd` to define the outcome and `to-issues` to break the approved work into independently deliverable slices. Review the proposed PRD and issue text before publishing it.
 
 ## Planning & Design
 
