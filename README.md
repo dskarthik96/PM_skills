@@ -111,3 +111,7 @@ These skills help you write, refactor, and fix code.
   ```
   npx skills@latest add mattpocock/skills/obsidian-vault
   ```
+
+## Repository layout
+
+Each top-level skill folder contains its `SKILL.md` and any supporting material. `.github/workflows/ci.yml` validates skill metadata and checks shell script syntax. Pull requests to `main` run the **Verify changes** check.
